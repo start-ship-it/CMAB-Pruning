@@ -27,7 +27,7 @@
 
 CMAB demonstrates highly competitive parameter compression across multiple MLLM architectures([LLaVA](https://github.com/haotian-liu/LLaVA),[Qwen](https://github.com/QwenLM/Qwen) ) on both multimodal cognitive reasoning and text-only language modeling tasks.
 
-**Zero-shot performance of LLaVA-1.5-7B at 50% sparsity:**
+**Zero-shot performance of [LLaVA-1.5-7B](https://www.modelscope.cn/models/llava-hf/llava-1.5-7b-hf) at 50% sparsity:**
 
 | Method | TextVQA↑ | ChartQA↑ | MME↑ | POPE↑ | MMBench↑ | Rel_ACC(%)↑ | WikiText↓ | C4↓ | Rel_PPL(%)↑ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
