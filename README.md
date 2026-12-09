@@ -52,6 +52,7 @@ CMAB demonstrates highly competitive parameter compression across multiple MLLM 
 | ECoFLaP | **63.77** | 45.20 | 35.49/66.54 | 87.50 | 73.97 | 93.11 | 9.25 | 14.40 | 71.83 |
 | Wanda | <u>63.63</u> | 44.32 | <u>38.21</u>/67.84 | <u>88.33</u> | 76.59 | 95.00 | 8.24 | <u>12.10</u> | <u>83.00</u> |
 | **CMAB(Ours)** | 63.40 | <u>46.72</u> | **40.45**/<u>69.25</u> | **88.50** | **77.92** | **97.32** | **8.15** | **11.97** | **83.90** |
+
 *Note: **Bold** and <u>underlined</u> values denote the best and second-best results among pruned models, respectively.*
 ---
 
