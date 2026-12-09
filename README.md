@@ -7,10 +7,7 @@
 [![ModelScope](https://img.shields.io/badge/🤖%20ModelScope-Models-purple.svg)]()
 [![Python](https://img.shields.io/badge/Python-3.10+-green.svg)]()
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1+-orange.svg)]()
-</div>
-After the paper is published, we will open source all the code.
-<br/>
----
+
 
 ## 🌟 Highlights
 
