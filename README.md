@@ -54,6 +54,7 @@ CMAB demonstrates highly competitive parameter compression across multiple MLLM 
 | **CMAB(Ours)** | 63.40 | <u>46.72</u> | **40.45**/<u>69.25</u> | **88.50** | **77.92** | **97.32** | **8.15** | **11.97** | **83.90** |
 
 **Note: Bold and <u>underlined</u> values denote the best and second-best results among pruned models, respectively.**
+
 ---
 
 ## 🚀 Quick Start
