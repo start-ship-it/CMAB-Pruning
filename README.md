@@ -32,12 +32,12 @@ CMAB demonstrates highly competitive parameter compression across multiple MLLM 
 | Method | TextVQA↑ | ChartQA↑ | MME↑ | POPE↑ | MMBench↑ | Rel_ACC(%)↑ | WikiText↓ | C4↓ | Rel_PPL(%)↑ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Dense | 47.89 | 18.28 | 41.43/72.13 | 84.50 | 76.51 | 100.00 | 6.83 | 9.27 | 100.00 |
-| Magnitude | 39.54 | 12.68 | 29.73/36.00 | 71.50 | 65.00 | 73.86 | 13.17 | 21.04 | 47.96 |
-| SparseGPT | 44.13 | 14.92 | **35.54**/**67.02** | **83.17** | <u>70.08</u> | **90.40** | 9.52 | 12.50 | 72.95 |
-| RIA | <u>44.99</u> | <u>15.36</u> | 28.84/<u>65.85</u> | <u>82.17</u> | 69.02 | 87.72 | 8.86 | 11.77 | 77.92 |
-| OWL | 44.08 | 14.68 | 28.26/46.50 | 77.00 | 66.97 | 80.60 | 9.52 | 12.07 | 74.37 |
-| ECoFLaP | 43.91 | 15.04 | 29.24/59.48 | 80.17 | 66.73 | 84.84 | 10.12 | 13.03 | 69.32 |
-| Wanda | 44.91 | **15.80** | 30.71/65.72 | 81.70 | 69.50 | 88.83 | <u>8.76</u> | <u>11.52</u> | <u>79.22</u> |
+| [Magnitude](https://github.com/magnitudedev/magnitude) | 39.54 | 12.68 | 29.73/36.00 | 71.50 | 65.00 | 73.86 | 13.17 | 21.04 | 47.96 |
+| [SparseGPT](https://github.com/ist-daslab/sparsegpt) | 44.13 | 14.92 | **35.54**/**67.02** | **83.17** | <u>70.08</u> | **90.40** | 9.52 | 12.50 | 72.95 |
+| [RIA](https://github.com/biomedical-cybernetics/Relative-importance-and-activation-pruning) | <u>44.99</u> | <u>15.36</u> | 28.84/<u>65.85</u> | <u>82.17</u> | 69.02 | 87.72 | 8.86 | 11.77 | 77.92 |
+| [OWL](https://github.com/luuyin/OWL) | 44.08 | 14.68 | 28.26/46.50 | 77.00 | 66.97 | 80.60 | 9.52 | 12.07 | 74.37 |
+| [ECoFLaP](https://github.com/ylsung/ECoFLaP) | 43.91 | 15.04 | 29.24/59.48 | 80.17 | 66.73 | 84.84 | 10.12 | 13.03 | 69.32 |
+| [Wanda](https://github.com/locuslab/wanda) | 44.91 | **15.80** | 30.71/65.72 | 81.70 | 69.50 | 88.83 | <u>8.76</u> | <u>11.52</u> | <u>79.22</u> |
 | **CMAB(Ours)** | **45.17** | **15.80** | <u>33.21</u>/65.32 | 81.67 | **70.17** | <u>89.96</u> | **8.67** | **11.47** | **79.80** |
 
 **Zero-shot performance of [LLaVA-v1.6-Mistral-7B](https://www.modelscope.cn/models/llava-hf/llava-v1.6-mistral-7b-hf) at 50% sparsity:**
