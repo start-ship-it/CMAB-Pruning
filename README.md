@@ -9,10 +9,6 @@
 
 ---
 
-## 📝 Citation
-
-If you find this work useful in your research, please consider citing our paper:
-
 ```bibtex
 @article{WU2026135435,
   title   = {A Cross-Modal Activation Balance-Aware Pruning Method for Multimodal Large Language Models},
