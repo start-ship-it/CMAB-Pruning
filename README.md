@@ -14,8 +14,8 @@
   pages   = {135435},
   year    = {2026},
   issn    = {0957-4174},
-  doi     = {[https://doi.org/10.1016/j.eswa.2026.135435](https://doi.org/10.1016/j.eswa.2026.135435)},
-  url     = {[https://www.sciencedirect.com/science/article/pii/S095741742604337X](https://www.sciencedirect.com/science/article/pii/S095741742604337X)},
+  doi     = {https://doi.org/10.1016/j.eswa.2026.135435},
+  url     = {https://www.sciencedirect.com/science/article/pii/S095741742604337X},
   author  = {Qi Wu and Rui Pan and Jiaqi Zhao and Zecheng Liu and Wenhui Liu and Xiaoyan Chen}
 }
 
