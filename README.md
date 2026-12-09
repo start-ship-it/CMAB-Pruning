@@ -24,7 +24,7 @@
 ## 🌟 Highlights
 
 - **Theoretical Foundation**: We reveal that the fundamental cause of weight evaluation distortion in MLLM pruning is the heterogeneous distribution between visual and textual features under the OBD framework.
-- **Cross-Modal Feature Decoupling (CFD)**: Eliminates inter-modality magnitude biases and constructs a fair relative metric space for activations.
+- **Cross-Modal Feature Decoupling (CFD)**: Mitigates inter-modality magnitude biases and constructs a fair relative metric space for activations.
 - **Dynamic Information Fusion**: Employs a Linear Routing Functional (LRF) and Sparsity-Aware Temperature Modulation Mechanism (TMM) to achieve fine-grained, depth-adaptive modal balancing across Transformer layers.
 - **Training-Free & Fast**: Achieves performance comparable to computationally expensive second-order methods using only first-order computational cost.
 
