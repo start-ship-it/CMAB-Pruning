@@ -1,6 +1,6 @@
 <div align="center">
 
-# CMAB: A Cross-Modal Activation Balance-Aware Pruning Method for MLLMs
+# CMAB: A Cross-Modal Activation Balance-Aware Pruning Method for MLLMs (Expert Systems with Applications)
 
 [![Paper](https://img.shields.io/badge/Paper-ESWA%20Under%20Review-blue)](#)
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Models-orange.svg)]()
