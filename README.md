@@ -25,6 +25,8 @@ If you find this work useful in your research, please consider citing our paper:
   author  = {Qi Wu and Rui Pan and Jiaqi Zhao and Zecheng Liu and Wenhui Liu and Xiaoyan Chen}
 }
 
+```
+
 ## 🌟 Highlights
 
 - **Theoretical Foundation**: We reveal that the fundamental cause of weight evaluation distortion in MLLM pruning is the heterogeneous distribution between visual and textual features under the OBD framework.
