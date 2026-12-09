@@ -40,7 +40,7 @@ CMAB demonstrates highly competitive parameter compression across multiple MLLM 
 | Wanda | 44.91 | **15.80** | 30.71/65.72 | 81.70 | 69.50 | 88.83 | <u>8.76</u> | <u>11.52</u> | <u>79.22</u> |
 | **CMAB(Ours)** | **45.17** | **15.80** | <u>33.21</u>/65.32 | 81.67 | **70.17** | <u>89.96</u> | **8.67** | **11.47** | **79.80** |
 
-**Zero-shot performance of LLaVA-v1.6-Mistral-7B at 50% sparsity:**
+**Zero-shot performance of [LLaVA-v1.6-Mistral-7B](https://www.modelscope.cn/models/llava-hf/llava-v1.6-mistral-7b-hf) at 50% sparsity:**
 
 | Method | TextVQA↑ | ChartQA↑ | MME↑ | POPE↑ | MMBench↑ | Rel_ACC(%)↑ | WikiText↓ | C4↓ | Rel_PPL(%)↑ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
