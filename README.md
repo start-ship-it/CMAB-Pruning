@@ -7,7 +7,7 @@
 [![ModelScope](https://img.shields.io/badge/🤖%20ModelScope-Models-purple.svg)]()
 [![Python](https://img.shields.io/badge/Python-3.10+-green.svg)]()
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1+-orange.svg)]()
-
+</div>
 
 ## 🌟 Highlights
 
