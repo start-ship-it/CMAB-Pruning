@@ -1,7 +1,7 @@
 <div align="center">
 
 # CMAB: A Cross-Modal Activation Balance-Aware Pruning Method for MLLMs (Expert Systems with Applications)
-
+</div>
 ## 🌟 Highlights
 
 - **Theoretical Foundation**: We reveal that the fundamental cause of weight evaluation distortion in MLLM pruning is the heterogeneous distribution between visual and textual features under the OBD framework.
