@@ -5,6 +5,7 @@
 </div>
 
 - **Paper**：["A Cross-Modal Activation Balance-Aware Pruning Method for MLLMs"](https://doi.org/10.1016/j.eswa.2026.135435).
+- **Authors**:[Qi Wu](https://orcid.org/0009-0003-9430-9817), Rui Pan, Jiaqi Zhao, Zecheng Liu, Wenhui Liu, Xiaoyan Chen
 
 
 ## 🌟 Highlights
