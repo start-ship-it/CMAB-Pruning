@@ -2,55 +2,100 @@
 
 Speedup ratios (`Dense Latency / 2:4 Sparse Latency`) across sequence lengths $M \in [1, 65536]$ using PyTorch `to_sparse_semi_structured` on NVIDIA Sparse Tensor Cores (values exceeding the `1.00x` break-even point are highlighted in **bold**):
 
-**1. LLaVA-v1.6-Mistral-7B (GQA Architecture)**
+<table align="center">
+  <thead>
+    <tr>
+      <th rowspan="2" align="center">M (Tokens)</th>
+      <th colspan="4" align="center">LLaVA-v1.6-Mistral-7B (GQA)</th>
+      <th colspan="4" align="center">LLaVA-1.5-7B (MHA)</th>
+      <th colspan="4" align="center">Qwen3-VL-8B-Instruct (GQA)</th>
+    </tr>
+    <tr>
+      <th align="center">q/o</th>
+      <th align="center">k/v</th>
+      <th align="center">up/gate</th>
+      <th align="center">down</th>
+      <th align="center">q/o</th>
+      <th align="center">k/v</th>
+      <th align="center">up/gate</th>
+      <th align="center">down</th>
+      <th align="center">q/o</th>
+      <th align="center">k/v</th>
+      <th align="center">up/gate</th>
+      <th align="center">down</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>1</b></td>
+      <td align="center">0.03x</td><td align="center">0.02x</td><td align="center">0.09x</td><td align="center">0.13x</td>
+      <td align="center">0.03x</td><td align="center">0.03x</td><td align="center">0.09x</td><td align="center">0.10x</td>
+      <td align="center">0.03x</td><td align="center">0.02x</td><td align="center">0.10x</td><td align="center">0.11x</td>
+    </tr>
+    <tr>
+      <td align="center"><b>64</b></td>
+      <td align="center">0.05x</td><td align="center">0.03x</td><td align="center">0.17x</td><td align="center">0.19x</td>
+      <td align="center">0.05x</td><td align="center">0.05x</td><td align="center">0.17x</td><td align="center">0.14x</td>
+      <td align="center">0.05x</td><td align="center">0.03x</td><td align="center">0.17x</td><td align="center">0.16x</td>
+    </tr>
+    <tr>
+      <td align="center"><b>256</b></td>
+      <td align="center">0.10x</td><td align="center">0.03x</td><td align="center">0.34x</td><td align="center">0.26x</td>
+      <td align="center">0.10x</td><td align="center">0.08x</td><td align="center">0.34x</td><td align="center">0.21x</td>
+      <td align="center">0.10x</td><td align="center">0.03x</td><td align="center">0.35x</td><td align="center">0.23x</td>
+    </tr>
+    <tr>
+      <td align="center"><b>512</b></td>
+      <td align="center">0.17x</td><td align="center">0.05x</td><td align="center">0.67x</td><td align="center">0.48x</td>
+      <td align="center">0.17x</td><td align="center">0.16x</td><td align="center">0.51x</td><td align="center">0.38x</td>
+      <td align="center">0.17x</td><td align="center">0.05x</td><td align="center">0.67x</td><td align="center">0.43x</td>
+    </tr>
+    <tr>
+      <td align="center"><b>1024</b></td>
+      <td align="center">0.34x</td><td align="center">0.10x</td><td align="center">1.00x</td><td align="center"><b>1.16x</b></td>
+      <td align="center">0.29x</td><td align="center">0.32x</td><td align="center">1.00x</td><td align="center">0.81x</td>
+      <td align="center">0.34x</td><td align="center">0.10x</td><td align="center">1.00x</td><td align="center"><b>1.01x</b></td>
+    </tr>
+    <tr>
+      <td align="center"><b>2048</b></td>
+      <td align="center">0.66x</td><td align="center">0.17x</td><td align="center"><b>1.80x</b></td><td align="center"><b>1.88x</b></td>
+      <td align="center">0.65x</td><td align="center">0.65x</td><td align="center"><b>1.66x</b></td><td align="center"><b>1.77x</b></td>
+      <td align="center">0.67x</td><td align="center">0.17x</td><td align="center"><b>1.66x</b></td><td align="center"><b>1.92x</b></td>
+    </tr>
+    <tr>
+      <td align="center"><b>4096</b></td>
+      <td align="center"><b>1.33x</b></td><td align="center">0.30x</td><td align="center"><b>1.65x</b></td><td align="center"><b>2.03x</b></td>
+      <td align="center"><b>1.32x</b></td><td align="center"><b>1.33x</b></td><td align="center"><b>1.76x</b></td><td align="center"><b>2.06x</b></td>
+      <td align="center"><b>1.35x</b></td><td align="center">0.34x</td><td align="center"><b>1.77x</b></td><td align="center"><b>2.08x</b></td>
+    </tr>
+    <tr>
+      <td align="center"><b>8192</b></td>
+      <td align="center"><b>1.84x</b></td><td align="center">0.67x</td><td align="center"><b>1.61x</b></td><td align="center"><b>1.74x</b></td>
+      <td align="center"><b>1.81x</b></td><td align="center"><b>1.82x</b></td><td align="center"><b>1.65x</b></td><td align="center"><b>1.75x</b></td>
+      <td align="center"><b>1.85x</b></td><td align="center">0.68x</td><td align="center"><b>1.64x</b></td><td align="center"><b>1.77x</b></td>
+    </tr>
+    <tr>
+      <td align="center"><b>16384</b></td>
+      <td align="center"><b>1.68x</b></td><td align="center"><b>1.35x</b></td><td align="center"><b>1.57x</b></td><td align="center"><b>1.59x</b></td>
+      <td align="center"><b>1.65x</b></td><td align="center"><b>1.65x</b></td><td align="center"><b>1.58x</b></td><td align="center"><b>1.62x</b></td>
+      <td align="center"><b>1.68x</b></td><td align="center"><b>1.39x</b></td><td align="center"><b>1.57x</b></td><td align="center"><b>1.63x</b></td>
+    </tr>
+    <tr>
+      <td align="center"><b>32768</b></td>
+      <td align="center"><b>1.58x</b></td><td align="center"><b>1.79x</b></td><td align="center"><b>1.57x</b></td><td align="center"><b>1.55x</b></td>
+      <td align="center"><b>1.58x</b></td><td align="center"><b>1.58x</b></td><td align="center"><b>1.56x</b></td><td align="center"><b>1.57x</b></td>
+      <td align="center"><b>1.59x</b></td><td align="center"><b>1.79x</b></td><td align="center"><b>1.57x</b></td><td align="center"><b>1.59x</b></td>
+    </tr>
+    <tr>
+      <td align="center"><b>65536</b></td>
+      <td align="center"><b>1.54x</b></td><td align="center"><b>1.65x</b></td><td align="center"><b>1.56x</b></td><td align="center"><b>1.54x</b></td>
+      <td align="center"><b>1.55x</b></td><td align="center"><b>1.57x</b></td><td align="center"><b>1.56x</b></td><td align="center"><b>1.54x</b></td>
+      <td align="center"><b>1.56x</b></td><td align="center"><b>1.63x</b></td><td align="center"><b>1.56x</b></td><td align="center"><b>1.57x</b></td>
+    </tr>
+  </tbody>
+</table>
 
-| M (Tokens) | `q/o_proj` | `k/v_proj` | `up/gate_proj` | `down_proj` |
-| :---: | :---: | :---: | :---: | :---: |
-| 1 | 0.03x | 0.02x | 0.09x | 0.13x |
-| 64 | 0.05x | 0.03x | 0.17x | 0.19x |
-| 256 | 0.10x | 0.03x | 0.34x | 0.26x |
-| 512 | 0.17x | 0.05x | 0.67x | 0.48x |
-| 1024 | 0.34x | 0.10x | 1.00x | **1.16x** |
-| 2048 | 0.66x | 0.17x | **1.80x** | **1.88x** |
-| 4096 | **1.33x** | 0.30x | **1.65x** | **2.03x** |
-| 8192 | **1.84x** | 0.67x | **1.61x** | **1.74x** |
-| 16384 | **1.68x** | **1.35x** | **1.57x** | **1.59x** |
-| 32768 | **1.58x** | **1.79x** | **1.57x** | **1.55x** |
-| 65536 | **1.54x** | **1.65x** | **1.56x** | **1.54x** |
-
-**2. LLaVA-1.5-7B (MHA Architecture)**
-
-| M (Tokens) | `q/o_proj` | `k/v_proj` | `up/gate_proj` | `down_proj` |
-| :---: | :---: | :---: | :---: | :---: |
-| 1 | 0.03x | 0.03x | 0.09x | 0.10x |
-| 64 | 0.05x | 0.05x | 0.17x | 0.14x |
-| 256 | 0.10x | 0.08x | 0.34x | 0.21x |
-| 512 | 0.17x | 0.16x | 0.51x | 0.38x |
-| 1024 | 0.29x | 0.32x | 1.00x | 0.81x |
-| 2048 | 0.65x | 0.65x | **1.66x** | **1.77x** |
-| 4096 | **1.32x** | **1.33x** | **1.76x** | **2.06x** |
-| 8192 | **1.81x** | **1.82x** | **1.65x** | **1.75x** |
-| 16384 | **1.65x** | **1.65x** | **1.58x** | **1.62x** |
-| 32768 | **1.58x** | **1.58x** | **1.56x** | **1.57x** |
-| 65536 | **1.55x** | **1.57x** | **1.56x** | **1.54x** |
-
-**3. Qwen3-VL-8B-Instruct (GQA Architecture)**
-
-| M (Tokens) | `q/o_proj` | `k/v_proj` | `up/gate_proj` | `down_proj` |
-| :---: | :---: | :---: | :---: | :---: |
-| 1 | 0.03x | 0.02x | 0.10x | 0.11x |
-| 64 | 0.05x | 0.03x | 0.17x | 0.16x |
-| 256 | 0.10x | 0.03x | 0.35x | 0.23x |
-| 512 | 0.17x | 0.05x | 0.67x | 0.43x |
-| 1024 | 0.34x | 0.10x | 1.00x | **1.01x** |
-| 2048 | 0.67x | 0.17x | **1.66x** | **1.92x** |
-| 4096 | **1.35x** | 0.34x | **1.77x** | **2.08x** |
-| 8192 | **1.85x** | 0.68x | **1.64x** | **1.77x** |
-| 16384 | **1.68x** | **1.39x** | **1.57x** | **1.63x** |
-| 32768 | **1.59x** | **1.79x** | **1.57x** | **1.59x** |
-| 65536 | **1.56x** | **1.63x** | **1.56x** | **1.57x** |
-
-*Note: **Bold** values indicate speedups exceeding the 1.00x break-even threshold over dense execution.*
+<p align="center"><em>Note: <b>Bold</b> values indicate speedups exceeding the 1.00x break-even threshold over dense execution.</em></p>
 
 <p align="center">
   <img width="32%" alt="Figure7a_01" src="https://github.com/user-attachments/assets/339505de-b00f-4fa3-bd89-4d04e2f6d1ab" />
