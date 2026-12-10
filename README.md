@@ -41,7 +41,7 @@ CMAB demonstrates highly competitive parameter compression across multiple MLLM 
 
 **Zero-shot performance of [LLaVA-1.5-7B](https://www.modelscope.cn/models/llava-hf/llava-1.5-7b-hf) at 50% sparsity:**
 
-| Method | [TextVQA]([https://textvqa.org/](https://www.modelscope.cn/datasets/lmms-lab/textvqa))↑ | [ChartQA](https://www.modelscope.cn/datasets/swift/ChartQA)↑ | [MME](https://www.modelscope.cn/datasets/lmms-lab/MME)↑ | [POPE](https://www.modelscope.cn/datasets/lmms-lab/POPE)↑ | [MMBench](https://www.modelscope.cn/datasets/lmms-lab/MMBench_CN)↑ | Rel_ACC(%)↑ | [WikiText](https://www.modelscope.cn/datasets/modelscope/wikitext/)↓ | [C4](https://www.modelscope.cn/datasets/allenai/c4)↓ | Rel_PPL(%)↑ |
+| Method | [TextVQA](https://www.modelscope.cn/datasets/lmms-lab/textvqa)↑ | [ChartQA](https://www.modelscope.cn/datasets/swift/ChartQA)↑ | [MME](https://www.modelscope.cn/datasets/lmms-lab/MME)↑ | [POPE](https://www.modelscope.cn/datasets/lmms-lab/POPE)↑ | [MMBench](https://www.modelscope.cn/datasets/lmms-lab/MMBench_CN)↑ | Rel_ACC(%)↑ | [WikiText](https://www.modelscope.cn/datasets/modelscope/wikitext/)↓ | [C4](https://www.modelscope.cn/datasets/allenai/c4)↓ | Rel_PPL(%)↑ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Dense | 47.89 | 18.28 | 41.43/72.13 | 84.50 | 76.51 | 100.00 | 6.83 | 9.27 | 100.00 |
 | [Magnitude](https://github.com/magnitudedev/magnitude) | 39.54 | 12.68 | 29.73/36.00 | 71.50 | 65.00 | 73.86 | 13.17 | 21.04 | 47.96 |
