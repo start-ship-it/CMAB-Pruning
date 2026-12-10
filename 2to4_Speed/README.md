@@ -1,7 +1,3 @@
-<img width="50%" height="50%" alt="Figure7a_01" src="https://github.com/user-attachments/assets/339505de-b00f-4fa3-bd89-4d04e2f6d1ab" />
-<img width="50%" height="50%" alt="Figure7b_01" src="https://github.com/user-attachments/assets/b3e9ad2f-9c7c-4c9e-abcb-0f2ffe65bfe3" />
-<img width="50%" height="50%" alt="Fig_Qwen3_GQA_Only_01" src="https://github.com/user-attachments/assets/bda03a25-7c6b-49b6-b77a-7a193c41b37b" />
-
 ### ⚡ 2:4 Structured Sparsity Kernel Speedup (M-Scaling)
 
 Speedup ratios (`Dense Latency / 2:4 Sparse Latency`) across sequence lengths $M \in [1, 65536]$ using PyTorch `to_sparse_semi_structured` on NVIDIA Sparse Tensor Cores (values exceeding the `1.00x` break-even point are highlighted in **bold**):
@@ -55,3 +51,9 @@ Speedup ratios (`Dense Latency / 2:4 Sparse Latency`) across sequence lengths $M
 | 65536 | **1.56x** | **1.63x** | **1.56x** | **1.57x** |
 
 *Note: **Bold** values indicate speedups exceeding the 1.00x break-even threshold over dense execution.*
+
+<p align="center">
+  <img width="32%" alt="Figure7a_01" src="https://github.com/user-attachments/assets/339505de-b00f-4fa3-bd89-4d04e2f6d1ab" />
+  <img width="32%" alt="Figure7b_01" src="https://github.com/user-attachments/assets/b3e9ad2f-9c7c-4c9e-abcb-0f2ffe65bfe3" />
+  <img width="32%" alt="Fig_Qwen3_GQA_Only_01" src="https://github.com/user-attachments/assets/bda03a25-7c6b-49b6-b77a-7a193c41b37b" />
+</p>
