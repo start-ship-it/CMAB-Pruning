@@ -1,6 +1,6 @@
 ### 🧩 Ablation Study
 
-**Ablation study of the core components of CMAB on LLaVA-1.5-7B at 50% sparsity:**
+**Table 3 Ablation study of the core components of CMAB on LLaVA-1.5-7B at 50% sparsity:**
 
 | Method | TextVQA↑ | ChartQA↑ | MME↑ | POPE↑ | MMBench↑ | Rel_ACC(%)↑ | WikiText↓ | C4↓ | Rel_PPL(%)↑ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -10,7 +10,7 @@
 | CFD+LRF | **45.17** | 15.24 | 31.12/62.59 | 81.50 | 69.51 | 87.81 | **8.65** | 11.44 | **80.00** |
 | **CFD+LRF+TMM** | **45.17** | **15.80** | **33.21**/65.32 | 81.67 | **70.17** | **89.96** | 8.67 | 11.47 | 79.80 |
 
-**Ablation study of the core components of CMAB on LLaVA-1.5-7B at 65% sparsity:**
+**Table 3 Ablation study of the core components of CMAB on LLaVA-1.5-7B at 65% sparsity:**
 
 | Method | TextVQA↑ | ChartQA↑ | MME↑ | POPE↑ | MMBench↑ | Rel_ACC(%)↑ | WikiText↓ | C4↓ | Rel_PPL(%)↑ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
