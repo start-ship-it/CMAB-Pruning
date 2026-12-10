@@ -22,6 +22,7 @@
 
 *Note: **Bold** values denote the best results among pruned models.*
 
+**Figure 4 to 5：**
 <p align="center">
   <img width="49%" alt="Figure4a_01" src="https://github.com/user-attachments/assets/30e58504-923f-4792-a256-47f142405489" />
   <img width="49%" alt="Figure4b_01" src="https://github.com/user-attachments/assets/e223e127-0b4b-4a45-945b-a3093a036133" />
