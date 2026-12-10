@@ -21,3 +21,11 @@
 | **CFD+LRF+TMM** | **35.10** | 10.28 | 25.71/34.24 | **70.50** | 54.68 | **65.66** | 21.42 | **22.56** | **36.49** |
 
 *Note: **Bold** values denote the best results among pruned models.*
+
+<p align="center">
+  <img width="49%" alt="Figure4a_01" src="https://github.com/user-attachments/assets/30e58504-923f-4792-a256-47f142405489" />
+  <img width="49%" alt="Figure4b_01" src="https://github.com/user-attachments/assets/406853bd-3f8c-4f14-9f11-9cd1575ec611" />
+</p>
+<p align="center">
+  <img width="98.5%" alt="Figure5_01" src="https://github.com/user-attachments/assets/8cb849cf-6bf3-446a-a5c1-debcb27046b6" />
+</p>
