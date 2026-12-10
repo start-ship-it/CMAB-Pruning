@@ -1,0 +1,17 @@
+# textvqa_val(5000)     chartqa(2500)      mme(2374)      pope(600)       mmbench_en_dev(1000)
+
+export HF_ENDPOINT="https://hf-mirror.com"
+export HF_TOKEN="hf_dummy1234567890abcdefghijklmnopqrst"
+sed -i 's/videos=videos, //g' /root/autodl-tmp/lmms-eval/lmms_eval/models/chat/llava_hf.py
+export HF_HOME="/root/autodl-tmp/hf_cache"
+export HF_DATASETS_CACHE="/root/autodl-tmp/hf_cache/datasets"
+source /etc/network_turbo
+
+accelerate launch --num_processes=1 -m lmms_eval \
+    --model llava_hf \
+    --model_args pretrained="/root/autodl-tmp/llava-v1.6-mistral-7b-hf/llava-v1.6-mistral-7b-magnitude-FULL-50",device_map="auto",attn_implementation="flash_attention_2" \
+    --tasks mmbench_en_dev \
+    --batch_size 1 \
+    --limit 1000 \
+    --log_samples \
+    --output_path ./logs/
