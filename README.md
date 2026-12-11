@@ -8,15 +8,16 @@
 - **Authors**: [Qi Wu](https://orcid.org/0009-0003-9430-9817), [Rui Pan](https://orcid.org/0009-0002-0411-3398), [Jiaqi Zhao](https://orcid.org/0009-0000-6063-7351), [Zecheng Liu](https://orcid.org/0009-0003-5292-8708), [Wenhui Liu](https://orcid.org/0009-0007-7009-7361), [Xiaoyan Chen](https://orcid.org/0000-0002-4456-660X)
 
 ```bibtex
-@article{WU2026135435,
-  title   = {A Cross-Modal Activation Balance-Aware Pruning Method for Multimodal Large Language Models},
-  journal = {Expert Systems with Applications},
-  pages   = {135435},
-  year    = {2026},
-  issn    = {0957-4174},
-  doi     = {https://doi.org/10.1016/j.eswa.2026.135435},
-  url     = {https://www.sciencedirect.com/science/article/pii/S095741742604337X},
-  author  = {Qi Wu and Rui Pan and Jiaqi Zhao and Zecheng Liu and Wenhui Liu and Xiaoyan Chen}
+@article{WU2027135435,
+title = {A cross-modal activation balance-aware pruning method for multimodal large language models},
+journal = {Expert Systems with Applications},
+volume = {339},
+pages = {135435},
+year = {2027},
+issn = {0957-4174},
+doi = {https://doi.org/10.1016/j.eswa.2026.135435},
+url = {https://www.sciencedirect.com/science/article/pii/S095741742604337X},
+author = {Qi Wu and Rui Pan and Jiaqi Zhao and Zecheng Liu and Wenhui Liu and Xiaoyan Chen}
 }
 
 ```
