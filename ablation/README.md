@@ -199,27 +199,6 @@ Table 4 Ablation study of the linear routing functional (LRF) components on **LL
 
 ### 🎛️ Hyperparameter Sensitivity Analysis (65% Sparsity)
 
-Fig 6 Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65%` sparsity (`seed=42`). **Bold** indicates the best result, and <u>underlined</u> indicates the second-best result.
-
-| Sweep Param | Value | Fixed Params | TextVQA↑ | POPE↑ | WikiText↓ | Global $\lambda$ | Layer 0–15 $\lambda$ | Layer 16–31 $\lambda$ |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **$\gamma$** | 0.5 | $\omega=1.0,\; T_0=1.0$ | <u>35.03</u> | 66.83 | 21.50 | 0.4337 | 0.5542 | 0.3133 |
-| **$\gamma$** | 1.0 | $\omega=1.0,\; T_0=1.0$ | **35.10** | **70.50** | <u>21.42</u> | 0.4010 | 0.5798 | 0.2223 |
-| **$\gamma$** | 1.5 | $\omega=1.0,\; T_0=1.0$ | 34.89 | <u>67.17</u> | 21.51 | 0.3670 | 0.6038 | 0.1303 |
-| **$\gamma$** | 2.0 | $\omega=1.0,\; T_0=1.0$ | 34.46 | 63.00 | **21.26** | 0.3420 | 0.6181 | 0.0658 |
-| **$\omega$** | 0 | $\gamma=1.0,\; T_0=1.0$ | **35.13** | <u>68.17</u> | 21.48 | 0.4004 | 0.5789 | 0.2219 |
-| **$\omega$** | 1.0 | $\gamma=1.0,\; T_0=1.0$ | <u>35.10</u> | **70.50** | 21.42 | 0.4010 | 0.5798 | 0.2223 |
-| **$\omega$** | 2.0 | $\gamma=1.0,\; T_0=1.0$ | 35.03 | 67.17 | **21.33** | 0.4017 | 0.5807 | 0.2227 |
-| **$\omega$** | 3.0 | $\gamma=1.0,\; T_0=1.0$ | 34.9 | 67.67 | <u>21.35</u> | 0.4024 | 0.5816 | 0.2231 |
-| **$\omega$** | 4.0 | $\gamma=1.0,\; T_0=1.0$ | 34.85 | 67.00 | 21.38 | 0.4030 | 0.5826 | 0.2235 |
-| **$\omega$** | 5.0 | $\gamma=1.0,\; T_0=1.0$ | 34.84 | 67.10 | 21.38 | 0.4037 | 0.5835 | 0.2239 |
-| **$T_0$** | 0.5 | $\gamma=1.0,\; \omega=1.0$ | 34.76 | 66.50 | 21.49 | 0.3576 | 0.6096 | 0.1056 |
-| **$T_0$** | 1.0 | $\gamma=1.0,\; \omega=1.0$ | **35.10** | **70.50** | **21.42** | 0.4010 | 0.5798 | 0.2223 |
-| **$T_0$** | 1.5 | $\gamma=1.0,\; \omega=1.0$ | **35.10** | 67.50 | <u>21.43</u> | 0.4269 | 0.5597 | 0.2941 |
-| **$T_0$** | 2.0 | $\gamma=1.0,\; \omega=1.0$ | 35.04 | <u>69.00</u> | 21.80 | 0.4427 | 0.5470 | 0.3384 |
-
-### 🎛️ Hyperparameter Sensitivity Analysis (65% Sparsity)
-
 Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65%` sparsity (`seed=42`). **Bold** indicates the best result, and <u>underlined</u> indicates the second-best result.
 
 | Sweep Param | Value | Fixed Params | TextVQA↑ | POPE↑ | WikiText↓ | Global $\lambda$ | Layer 0–15 $\lambda$ | Layer 16–31 $\lambda$ |
@@ -236,3 +215,142 @@ Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65%` spa
 | **$T_0$** | 1.5 | $\gamma=1.0,\; \omega=1.0$ | **35.10** | 67.50 | <u>21.43</u> | 0.4269 | 0.5597 | 0.2941 |
 | **$T_0$** | 2.0 | $\gamma=1.0,\; \omega=1.0$ | 35.04 | <u>69.00</u> | 21.80 | 0.4427 | 0.5470 | 0.3384 |
 | **Baseline ($\gamma, \omega, T_0$)** | **1.0** | Fixed at `1.0` | **35.10** | **70.50** | <u>21.42</u> | 0.4010 | 0.5798 | 0.2223 |
+
+
+### 🎛️ Hyperparameter Sensitivity Analysis (65% Sparsity)
+
+Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65%` sparsity (`seed=42`). **Bold** indicates the best result, and <u>underlined</u> indicates the second-best result.
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Sweep Param</th>
+      <th align="center">Value</th>
+      <th align="center">Fixed Params</th>
+      <th align="center">TextVQA↑</th>
+      <th align="center">POPE↑</th>
+      <th align="center">WikiText↓</th>
+      <th align="center">Global λ</th>
+      <th align="center">Layer 0–15 λ</th>
+      <th align="center">Layer 16–31 λ</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="3" align="center"><b>γ</b></td>
+      <td align="center">0.5</td>
+      <td rowspan="3" align="center">ω = 1.0, &nbsp; T<sub>0</sub> = 1.0</td>
+      <td align="center"><u>35.03</u></td>
+      <td align="center">66.83</td>
+      <td align="center">21.50</td>
+      <td align="center">0.4337</td>
+      <td align="center">0.5542</td>
+      <td align="center">0.3133</td>
+    </tr>
+    <tr>
+      <td align="center">1.5</td>
+      <td align="center">34.89</td>
+      <td align="center"><u>67.17</u></td>
+      <td align="center">21.51</td>
+      <td align="center">0.3670</td>
+      <td align="center">0.6038</td>
+      <td align="center">0.1303</td>
+    </tr>
+    <tr>
+      <td align="center">2.0</td>
+      <td align="center">34.46</td>
+      <td align="center">63.00</td>
+      <td align="center"><b>21.26</b></td>
+      <td align="center">0.3420</td>
+      <td align="center">0.6181</td>
+      <td align="center">0.0658</td>
+    </tr>
+    <tr>
+      <td rowspan="5" align="center"><b>ω</b></td>
+      <td align="center">0</td>
+      <td rowspan="5" align="center">γ = 1.0, &nbsp; T<sub>0</sub> = 1.0</td>
+      <td align="center"><b>35.13</b></td>
+      <td align="center"><u>68.17</u></td>
+      <td align="center">21.48</td>
+      <td align="center">0.4004</td>
+      <td align="center">0.5789</td>
+      <td align="center">0.2219</td>
+    </tr>
+    <tr>
+      <td align="center">2.0</td>
+      <td align="center">35.03</td>
+      <td align="center">67.17</td>
+      <td align="center"><b>21.33</b></td>
+      <td align="center">0.4017</td>
+      <td align="center">0.5807</td>
+      <td align="center">0.2227</td>
+    </tr>
+    <tr>
+      <td align="center">3.0</td>
+      <td align="center">34.9</td>
+      <td align="center">67.67</td>
+      <td align="center"><u>21.35</u></td>
+      <td align="center">0.4024</td>
+      <td align="center">0.5816</td>
+      <td align="center">0.2231</td>
+    </tr>
+    <tr>
+      <td align="center">4.0</td>
+      <td align="center">34.85</td>
+      <td align="center">67.00</td>
+      <td align="center">21.38</td>
+      <td align="center">0.4030</td>
+      <td align="center">0.5826</td>
+      <td align="center">0.2235</td>
+    </tr>
+    <tr>
+      <td align="center">5.0</td>
+      <td align="center">34.84</td>
+      <td align="center">67.10</td>
+      <td align="center">21.38</td>
+      <td align="center">0.4037</td>
+      <td align="center">0.5835</td>
+      <td align="center">0.2239</td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center"><b>T<sub>0</sub></b></td>
+      <td align="center">0.5</td>
+      <td rowspan="3" align="center">γ = 1.0, &nbsp; ω = 1.0</td>
+      <td align="center">34.76</td>
+      <td align="center">66.50</td>
+      <td align="center">21.49</td>
+      <td align="center">0.3576</td>
+      <td align="center">0.6096</td>
+      <td align="center">0.1056</td>
+    </tr>
+    <tr>
+      <td align="center">1.5</td>
+      <td align="center"><b>35.10</b></td>
+      <td align="center">67.50</td>
+      <td align="center"><u>21.43</u></td>
+      <td align="center">0.4269</td>
+      <td align="center">0.5597</td>
+      <td align="center">0.2941</td>
+    </tr>
+    <tr>
+      <td align="center">2.0</td>
+      <td align="center">35.04</td>
+      <td align="center"><u>69.00</u></td>
+      <td align="center">21.80</td>
+      <td align="center">0.4427</td>
+      <td align="center">0.5470</td>
+      <td align="center">0.3384</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Baseline (γ, ω, T<sub>0</sub>)</b></td>
+      <td align="center"><b>1.0</b></td>
+      <td align="center">Fixed at <code>1.0</code></td>
+      <td align="center"><b>35.10</b></td>
+      <td align="center"><b>70.50</b></td>
+      <td align="center"><u>21.42</u></td>
+      <td align="center">0.4010</td>
+      <td align="center">0.5798</td>
+      <td align="center">0.2223</td>
+    </tr>
+  </tbody>
+</table>
