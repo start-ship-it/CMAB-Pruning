@@ -197,29 +197,10 @@ Table 4 Ablation study of the linear routing functional (LRF) components on **LL
 | Energy + JS | $\text{E} + \omega \cdot \mathcal{D}_{JS}$ | 0.4041 | 34.96 | 10.24 | <u>25.45</u>/30.91 | 66.17 | 51.65 | <u>63.19</u> | **21.37** | 22.61 | <u>36.48</u> |
 | **Full LRF(Ours)** | $\text{E} + \omega \cdot \Delta\sigma \cdot \mathcal{D}_{JS}$ | 0.4010 | **35.10** | <u>10.28</u> | **25.71**/**34.24** | **70.50** | **54.68** | **65.66** | <u>21.42</u> | **22.56** | **36.49** |
 
-### 🎛️ Hyperparameter Sensitivity Analysis (65% Sparsity)
-
-Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65%` sparsity (`seed=42`). **Bold** indicates the best result, and <u>underlined</u> indicates the second-best result.
-
-| Sweep Param | Value | Fixed Params | TextVQA↑ | POPE↑ | WikiText↓ | Global $\lambda$ | Layer 0–15 $\lambda$ | Layer 16–31 $\lambda$ |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **$\gamma$** | 0.5 | $\omega=1.0,\; T_0=1.0$ | <u>35.03</u> | 66.83 | 21.50 | 0.4337 | 0.5542 | 0.3133 |
-| **$\gamma$** | 1.5 | $\omega=1.0,\; T_0=1.0$ | 34.89 | <u>67.17</u> | 21.51 | 0.3670 | 0.6038 | 0.1303 |
-| **$\gamma$** | 2.0 | $\omega=1.0,\; T_0=1.0$ | 34.46 | 63.00 | **21.26** | 0.3420 | 0.6181 | 0.0658 |
-| **$\omega$** | 0 | $\gamma=1.0,\; T_0=1.0$ | **35.13** | <u>68.17</u> | 21.48 | 0.4004 | 0.5789 | 0.2219 |
-| **$\omega$** | 2.0 | $\gamma=1.0,\; T_0=1.0$ | 35.03 | 67.17 | **21.33** | 0.4017 | 0.5807 | 0.2227 |
-| **$\omega$** | 3.0 | $\gamma=1.0,\; T_0=1.0$ | 34.9 | 67.67 | <u>21.35</u> | 0.4024 | 0.5816 | 0.2231 |
-| **$\omega$** | 4.0 | $\gamma=1.0,\; T_0=1.0$ | 34.85 | 67.00 | 21.38 | 0.4030 | 0.5826 | 0.2235 |
-| **$\omega$** | 5.0 | $\gamma=1.0,\; T_0=1.0$ | 34.84 | 67.10 | 21.38 | 0.4037 | 0.5835 | 0.2239 |
-| **$T_0$** | 0.5 | $\gamma=1.0,\; \omega=1.0$ | 34.76 | 66.50 | 21.49 | 0.3576 | 0.6096 | 0.1056 |
-| **$T_0$** | 1.5 | $\gamma=1.0,\; \omega=1.0$ | **35.10** | 67.50 | <u>21.43</u> | 0.4269 | 0.5597 | 0.2941 |
-| **$T_0$** | 2.0 | $\gamma=1.0,\; \omega=1.0$ | 35.04 | <u>69.00</u> | 21.80 | 0.4427 | 0.5470 | 0.3384 |
-| **Baseline ($\gamma, \omega, T_0$)** | **1.0** | Fixed at `1.0` | **35.10** | **70.50** | <u>21.42</u> | 0.4010 | 0.5798 | 0.2223 |
-
 
 ### 🎛️ Hyperparameter Sensitivity Analysis (65% Sparsity)
 
-Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65%` sparsity (`seed=42`). **Bold** indicates the best result, and <u>underlined</u> indicates the second-best result.
+Fig 6 Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65%` sparsity (`seed=42`). **Bold** indicates the best result, and <u>underlined</u> indicates the second-best result.
 
 <table align="center">
   <thead>
