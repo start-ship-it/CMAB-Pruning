@@ -339,7 +339,7 @@ Fig 6 Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65
 
 ### 🎲 Statistical Robustness Evaluation Across 5 Random Seeds (50% Sparsity)
 
-Statistical robustness evaluation of **LLaVA-1.5-7B** at `50%` sparsity across 5 distinct random seeds (`seed ∈ {0, 42, 1024, 2026, 3407}`).
+Appendix D Statistical robustness evaluation of **LLaVA-1.5-7B** at `50%` sparsity across 5 distinct random seeds (`seed ∈ {0, 42, 1024, 2026, 3407}`).
 
 <table align="center">
   <thead>
@@ -397,7 +397,7 @@ Statistical robustness evaluation of **LLaVA-1.5-7B** at `50%` sparsity across 5
       <td align="center">79.09</td>
     </tr>
     <tr>
-      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="left"><b>CMAB(Ours)</b></td>
       <td align="center">45.39</td>
       <td align="center">15.72</td>
       <td align="center">32.54/65.74</td>
@@ -434,7 +434,7 @@ Statistical robustness evaluation of **LLaVA-1.5-7B** at `50%` sparsity across 5
       <td align="center">79.22</td>
     </tr>
     <tr>
-      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="left"><b>CMAB(Ours)</b></td>
       <td align="center">45.17</td>
       <td align="center">15.80</td>
       <td align="center">33.21/65.32</td>
@@ -471,7 +471,7 @@ Statistical robustness evaluation of **LLaVA-1.5-7B** at `50%` sparsity across 5
       <td align="center">79.22</td>
     </tr>
     <tr>
-      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="left"><b>CMAB(Ours)</b></td>
       <td align="center">45.51</td>
       <td align="center">15.80</td>
       <td align="center">32.90/65.08</td>
@@ -508,7 +508,7 @@ Statistical robustness evaluation of **LLaVA-1.5-7B** at `50%` sparsity across 5
       <td align="center">79.13</td>
     </tr>
     <tr>
-      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="left"><b>CMAB(Ours)</b></td>
       <td align="center">45.30</td>
       <td align="center">15.28</td>
       <td align="center">35.58/66.56</td>
@@ -545,7 +545,7 @@ Statistical robustness evaluation of **LLaVA-1.5-7B** at `50%` sparsity across 5
       <td align="center">79.16</td>
     </tr>
     <tr>
-      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="left"><b>CMAB(Ours)</b></td>
       <td align="center">45.38</td>
       <td align="center">15.68</td>
       <td align="center">32.95/65.21</td>
