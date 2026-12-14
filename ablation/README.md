@@ -335,3 +335,226 @@ Fig 6 Hyperparameter sensitivity analysis of **CMAB** on **LLaVA-1.5-7B** at `65
     </tr>
   </tbody>
 </table>
+
+
+### 🎲 Statistical Robustness Evaluation Across 5 Random Seeds (50% Sparsity)
+
+Statistical robustness evaluation of **LLaVA-1.5-7B** at `50%` sparsity across 5 distinct random seeds (`seed ∈ {0, 42, 1024, 2026, 3407}`).
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Seed</th>
+      <th align="left">Method</th>
+      <th align="center">TextVQA↑</th>
+      <th align="center">ChartQA↑</th>
+      <th align="center">MME↑</th>
+      <th align="center">POPE↑</th>
+      <th align="center">MMBench↑</th>
+      <th align="center">Rel<sub>ACC</sub>(%)↑</th>
+      <th align="center">WikiText↓</th>
+      <th align="center">C4↓</th>
+      <th align="center">Rel<sub>PPL</sub>(%)↑</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>-</b></td>
+      <td align="left">Dense</td>
+      <td align="center">47.89</td>
+      <td align="center">18.28</td>
+      <td align="center">41.43/72.13</td>
+      <td align="center">84.50</td>
+      <td align="center">76.51</td>
+      <td align="center">100</td>
+      <td align="center">6.83</td>
+      <td align="center">9.27</td>
+      <td align="center">100</td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center"><b>0</b></td>
+      <td align="left">SparseGPT</td>
+      <td align="center">44.08</td>
+      <td align="center">14.84</td>
+      <td align="center">35.49/67.05</td>
+      <td align="center">83.33</td>
+      <td align="center">69.03</td>
+      <td align="center">90.11</td>
+      <td align="center">9.49</td>
+      <td align="center">12.46</td>
+      <td align="center">73.18</td>
+    </tr>
+    <tr>
+      <td align="left">Wanda</td>
+      <td align="center">45.00</td>
+      <td align="center">15.88</td>
+      <td align="center">30.40/64.20</td>
+      <td align="center">81.83</td>
+      <td align="center">70.46</td>
+      <td align="center">88.69</td>
+      <td align="center">8.78</td>
+      <td align="center">11.53</td>
+      <td align="center">79.09</td>
+    </tr>
+    <tr>
+      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="center">45.39</td>
+      <td align="center">15.72</td>
+      <td align="center">32.54/65.74</td>
+      <td align="center">80.83</td>
+      <td align="center">70.59</td>
+      <td align="center">89.73</td>
+      <td align="center">8.61</td>
+      <td align="center">11.35</td>
+      <td align="center"><b>80.50</b></td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center"><b>42</b></td>
+      <td align="left">SparseGPT</td>
+      <td align="center">44.13</td>
+      <td align="center">14.92</td>
+      <td align="center">35.54/67.02</td>
+      <td align="center">83.17</td>
+      <td align="center">70.08</td>
+      <td align="center">90.40</td>
+      <td align="center">9.52</td>
+      <td align="center">12.50</td>
+      <td align="center">72.95</td>
+    </tr>
+    <tr>
+      <td align="left">Wanda</td>
+      <td align="center">44.91</td>
+      <td align="center">15.80</td>
+      <td align="center">30.71/65.72</td>
+      <td align="center">81.70</td>
+      <td align="center">69.55</td>
+      <td align="center">88.83</td>
+      <td align="center">8.76</td>
+      <td align="center">11.52</td>
+      <td align="center">79.22</td>
+    </tr>
+    <tr>
+      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="center">45.17</td>
+      <td align="center">15.80</td>
+      <td align="center">33.21/65.32</td>
+      <td align="center">81.67</td>
+      <td align="center">70.10</td>
+      <td align="center">89.96</td>
+      <td align="center">8.67</td>
+      <td align="center">11.47</td>
+      <td align="center"><b>79.80</b></td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center"><b>1024</b></td>
+      <td align="left">SparseGPT</td>
+      <td align="center">44.19</td>
+      <td align="center">14.96</td>
+      <td align="center">35.89/66.30</td>
+      <td align="center">83.33</td>
+      <td align="center">69.23</td>
+      <td align="center">90.29</td>
+      <td align="center">9.49</td>
+      <td align="center">12.47</td>
+      <td align="center">73.15</td>
+    </tr>
+    <tr>
+      <td align="left">Wanda</td>
+      <td align="center">45.23</td>
+      <td align="center">16.04</td>
+      <td align="center">31.07/64.26</td>
+      <td align="center">81.67</td>
+      <td align="center">69.74</td>
+      <td align="center">88.98</td>
+      <td align="center">8.76</td>
+      <td align="center">11.52</td>
+      <td align="center">79.22</td>
+    </tr>
+    <tr>
+      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="center">45.51</td>
+      <td align="center">15.80</td>
+      <td align="center">32.90/65.08</td>
+      <td align="center">81.17</td>
+      <td align="center">70.17</td>
+      <td align="center">89.81</td>
+      <td align="center">8.59</td>
+      <td align="center">11.36</td>
+      <td align="center"><b>80.56</b></td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center"><b>2026</b></td>
+      <td align="left">SparseGPT</td>
+      <td align="center">44.23</td>
+      <td align="center">14.88</td>
+      <td align="center">33.48/67.01</td>
+      <td align="center">83.17</td>
+      <td align="center">69.23</td>
+      <td align="center">89.40</td>
+      <td align="center">9.49</td>
+      <td align="center">12.46</td>
+      <td align="center">73.18</td>
+    </tr>
+    <tr>
+      <td align="left">Wanda</td>
+      <td align="center">45.13</td>
+      <td align="center">15.44</td>
+      <td align="center">32.86/65.28</td>
+      <td align="center">81.67</td>
+      <td align="center">70.46</td>
+      <td align="center">89.54</td>
+      <td align="center">8.78</td>
+      <td align="center">11.52</td>
+      <td align="center">79.13</td>
+    </tr>
+    <tr>
+      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="center">45.30</td>
+      <td align="center">15.28</td>
+      <td align="center">35.58/66.56</td>
+      <td align="center">80.67</td>
+      <td align="center">70.37</td>
+      <td align="center"><b>90.63</b></td>
+      <td align="center">8.63</td>
+      <td align="center">11.36</td>
+      <td align="center"><b>80.37</b></td>
+    </tr>
+    <tr>
+      <td rowspan="3" align="center"><b>3407</b></td>
+      <td align="left">SparseGPT</td>
+      <td align="center">44.45</td>
+      <td align="center">15.16</td>
+      <td align="center">35.71/66.44</td>
+      <td align="center">83.50</td>
+      <td align="center">69.73</td>
+      <td align="center">90.67</td>
+      <td align="center">9.48</td>
+      <td align="center">12.43</td>
+      <td align="center">73.31</td>
+    </tr>
+    <tr>
+      <td align="left">Wanda</td>
+      <td align="center">44.96</td>
+      <td align="center">15.80</td>
+      <td align="center">30.27/62.96</td>
+      <td align="center">81.67</td>
+      <td align="center">69.54</td>
+      <td align="center">88.03</td>
+      <td align="center">8.78</td>
+      <td align="center">11.51</td>
+      <td align="center">79.16</td>
+    </tr>
+    <tr>
+      <td align="left"><b>CMA (Ours)</b></td>
+      <td align="center">45.38</td>
+      <td align="center">15.68</td>
+      <td align="center">32.95/65.21</td>
+      <td align="center">81.00</td>
+      <td align="center">70.63</td>
+      <td align="center">89.77</td>
+      <td align="center">8.64</td>
+      <td align="center">11.39</td>
+      <td align="center"><b>80.22</b></td>
+    </tr>
+  </tbody>
+</table>
