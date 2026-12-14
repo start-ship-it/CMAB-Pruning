@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
 
-# (复用上方相同的 compute_dynamic_lambda_and_cma 函数...)
+# (Reuses the same compute_dynamic_lambda_and_cma function as above...)
 def compute_dynamic_lambda_and_cma(s, sparsity=0.65, omega=1.0, tau_0=1.0, gamma=1):
     eps = 1e-8
     true_h_diag = (s['t_sq'] + s['v_sq']) / (s['t_cnt'] + s['v_cnt'] + eps)
@@ -62,7 +62,7 @@ def generate_trend_plot(stats_path):
     sns.set_theme(style="whitegrid", context="paper", font_scale=1.4)
     plt.figure(figsize=(10, 6))
     
-    # 绘制带有趋势线的回归图 (order=2 表示二次多项式拟合)
+    # Plot regression trendlines (order=2 indicates quadratic polynomial fit)
     sns.lmplot(x='Layer', y='Rho', hue='Module', data=df, 
                palette=["#1f77b4", "#ff7f0e"], 
                scatter_kws={"s": 60, "alpha": 0.6, "edgecolor": "w"}, 
@@ -78,7 +78,7 @@ def generate_trend_plot(stats_path):
     plt.legend(loc='lower right', frameon=True, shadow=True)
     plt.tight_layout()
     plt.savefig("cma_correlation_trend.pdf", dpi=300, bbox_inches='tight')
-    print("✅ 趋势图已生成: cma_correlation_trend.pdf")
+    print("✅ Trendline plot generated: cma_correlation_trend.pdf")
 
 if __name__ == "__main__":
     CACHE_PATH = "./cma_Log1p_Qwen3vl_stats_T768_V192.pt"
