@@ -167,6 +167,32 @@ Zero-shot multimodal benchmark accuracy (`↑`, higher is better) and language m
   <img width="49%" alt="Figure4b_01" src="https://github.com/user-attachments/assets/e223e127-0b4b-4a45-945b-a3093a036133" />
 </p>
 <p align="center">
+
+  ### 🧩 Ablation Study on Linear Routing Functional (LRF) Components
+
+Table 4 Ablation study of the linear routing functional (LRF) components on **LLaVA-1.5-7B** at `50%` and `65%` sparsity levels (`seed=42`). **Bold** denotes the best result among pruned variants, and <u>underlined</u> denotes the second-best result.
+
+**1. 50% Sparsity (`seed=42`)**
+
+| Variant | LRF Components Activated | Global $\lambda$ | TextVQA↑ | ChartQA↑ | MME↑ | POPE↑ | MMBench↑ | Rel_ACC(%)↑ | WikiText↓ | C4↓ | Rel_PPL(%)↑ |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Dense | - | - | 47.89 | 18.28 | 41.43/72.13 | 84.50 | 76.51 | 100.00 | 6.83 | 9.27 | 100.00 |
+| Wanda | - | - | 44.91 | 15.80 | 30.71/65.72 | 81.70 | 69.50 | 88.83 | 8.76 | 11.52 | 79.22 |
+| Energy Only | E | 0.4234 | 45.11 | <u>15.28</u> | 30.98/63.12 | <u>81.50</u> | 70.13 | 88.03 | <u>8.67</u> | **11.47** | <u>79.80</u> |
+| Energy + Var | $\text{E} + \omega \cdot \Delta\sigma$ | 0.4959 | **45.36** | 15.20 | 30.76/<u>63.78</u> | 81.67 | 70.13 | 88.14 | **8.65** | <u>11.48</u> | **79.85** |
+| Energy + JS | $\text{E} + \omega \cdot \mathcal{D}_{JS}$ | 0.4266 | 45.07 | <u>15.28</u> | <u>31.16</u>/63.07 | <u>81.50</u> | **70.33** | 88.12 | <u>8.67</u> | **11.47** | <u>79.80</u> |
+| **Full LRF (Ours)** | $\text{E} + \omega \cdot \Delta\sigma \cdot \mathcal{D}_{JS}$ | 0.4239 | <u>45.17</u> | **15.80** | **33.21**/**65.32** | 81.67 | <u>70.17</u> | **89.96** | <u>8.67</u> | **11.47** | <u>79.80</u> |
+
+**2. 65% Sparsity (`seed=42`)**
+
+| Variant | LRF Components Activated | Global $\lambda$ | TextVQA↑ | ChartQA↑ | MME↑ | POPE↑ | MMBench↑ | Rel_ACC(%)↑ | WikiText↓ | C4↓ | Rel_PPL(%)↑ |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Dense | - | - | 47.89 | 18.28 | 41.43/72.13 | 84.50 | 76.51 | 100.00 | 6.83 | 9.27 | 100.00 |
+| Wanda | - | - | 34.63 | 9.56 | 25.71/34.47 | 70.33 | 55.52 | 65.04 | 22.39 | 24.67 | 34.04 |
+| Energy Only | E | 0.4004 | <u>35.07</u> | 10.08 | 25.36/30.42 | <u>66.83</u> | <u>52.25</u> | <u>63.19</u> | 21.48 | <u>22.57</u> | 36.43 |
+| Energy + Var | $\text{E} + \omega \cdot \Delta\sigma$ | 0.4907 | 34.58 | **10.56** | 25.36/29.80 | 61.67 | 51.05 | 62.03 | 21.67 | 22.73 | 36.15 |
+| Energy + JS | $\text{E} + \omega \cdot \mathcal{D}_{JS}$ | 0.4041 | 34.96 | 10.24 | <u>25.45</u>/30.91 | 66.17 | 51.65 | <u>63.19</u> | **21.37** | 22.61 | <u>36.48</u> |
+| **Full LRF (Ours)** | $\text{E} + \omega \cdot \Delta\sigma \cdot \mathcal{D}_{JS}$ | 0.4010 | **35.10** | <u>10.28</u> | **25.71**/**34.24** | **70.50** | **54.68** | **65.66** | <u>21.42</u> | **22.56** | **36.49** |
   <img width="98.5%" alt="Figure5_01" src="https://github.com/user-attachments/assets/8cb849cf-6bf3-446a-a5c1-debcb27046b6" />
 </p>
 
